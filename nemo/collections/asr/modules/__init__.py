@@ -45,6 +45,8 @@ from nemo.collections.asr.modules.rnnt import (  # noqa: F401
     SampledRNNTJoint,
     StatelessTransducerDecoder,
 )
+from nemo.collections.asr.modules.hf_audio_encoder import HFAudioEncoder  # noqa: F401
+from nemo.collections.asr.modules.hf_autoregressive_decoder import HFAutoregressiveDecoder  # noqa: F401
 from nemo.collections.asr.modules.ssl_modules import (
     ConformerMultiLayerFeaturePreprocessor,
     ConvFeatureMaksingWrapper,
@@ -54,6 +56,8 @@ from nemo.collections.asr.modules.ssl_modules import (
 )
 
 __all__ = [
+    'HFAudioEncoder',
+    'HFAutoregressiveDecoder',
     'AudioToMelSpectrogramPreprocessor',
     'AudioToMFCCPreprocessor',
     'CropOrPadSpectrogramAugmentation',
