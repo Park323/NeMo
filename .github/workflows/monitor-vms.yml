@@ -1,8 +1,6 @@
 # Regularly updates the CI container
 name: Reboots VMs in a controlled way
 on:
-  schedule:
-    - cron: 0/15 * * * *
   workflow_dispatch:
 
 jobs:

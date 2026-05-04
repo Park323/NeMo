@@ -13,8 +13,6 @@
 # limitations under the License.
 name: Update build cache
 on:
-  schedule:
-    - cron: 0 0 * * *
   push:
     branches:
       - main
